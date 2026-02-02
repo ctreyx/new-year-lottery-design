@@ -1,0 +1,52 @@
+# Node
+node_modules/
+
+# Build outputs
+dist/
+build/
+.out/
+
+# Vite
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# pnpm
+.pnpm-store/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Local history
+local.history/
+
+# MacOS
+*.swp
+
+# Misc
+.cache/
+
+# IDEs
+.idea/
+
+# Lock files (optional)
+# package-lock.json
+# yarn.lock
